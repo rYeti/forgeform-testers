@@ -155,6 +155,17 @@ jobs:
           path: ~/.npm
           key: npm-android-${{ hashFiles('**/package-lock.json') }}
           restore-keys: npm-android-
+      # ForgeForm's build.gradle.kts reads its release signing keys from android/key.properties
+      # even for a debug build, and fails without the file. Placeholders are enough: a debug build
+      # signs with the debug key and never uses them.
+      - name: Placeholder signing file (ForgeForm only)
+        env:
+          APP_DIR: ${{ inputs.source_repo != '' && format('src/{0}', inputs.app_dir) || inputs.app_dir }}
+        run: |
+          f="$APP_DIR/android/key.properties"
+          if [ -d "$APP_DIR/android" ] && [ ! -e "$f" ] && grep -q 'key.properties' "$APP_DIR/android/app/build.gradle.kts" 2>/dev/null; then
+            printf 'keyAlias=placeholder\nkeyPassword=placeholder\nstorePassword=placeholder\nstoreFile=placeholder.jks\n' > "$f"
+          fi
       - name: Build APK (any framework, log kept private)
         env:
           APP_DIR: ${{ inputs.source_repo != '' && format('src/{0}', inputs.app_dir) || inputs.app_dir }}
