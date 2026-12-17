@@ -1,0 +1,16 @@
+# Starts "Agent testers" with its defaults when .github/start-run changes.
+# A workflow_dispatch sent with the job's own token is allowed to start a run.
+name: Start testers
+on:
+  push:
+    branches: [main]
+    paths: [.github/start-run]
+permissions:
+  actions: write
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run agent-testers.yml --repo "$GITHUB_REPOSITORY" --ref main
