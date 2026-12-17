@@ -33,6 +33,7 @@ iOS
 - Tick the health-data consent: the app cannot be used without it.
 - Allow notifications when asked, unless your persona says otherwise.
 - Never pay, start a trial or open a store purchase. Looking at the Premium screen is fine.
+- Known issue (already reported, do not report again): starting a workout whose exercises have no sets crashes with a red RangeError screen. Give every exercise a set first.
 - Out of scope: the barcode scanner and camera (the emulator has no camera), joining a
   trainer (you have no invite code), the Trainer Console.
 

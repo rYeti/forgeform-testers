@@ -12,7 +12,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Sign up, create a workout plan with a push day (bench press, overhead press, triceps), start that workout, log 3 sets of bench press with weight and reps, finish it and find the session again in the history or progress.",
+    "goal": "Sign up, create a workout plan with a push day (bench press, overhead press, triceps). Give EVERY exercise at least one set with weight and reps in the plan before you start it (starting a workout whose exercises have no sets is a known crash: do not spend actions on it). Start the workout, log 3 sets of bench press, finish it, then find the session again in the history or progress.",
     "locale": "en-US",
     "geo": [40.7128, -74.006],
     "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
@@ -39,7 +39,7 @@
     "id": "grace",
     "platform": "android",
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
-    "goal": "Sign up, log today's body weight, set a goal weight, and look at the weight progress. Checks that every label and number stays readable at 200% text.",
+    "goal": "Sign up, log today's body weight, set a goal weight, and look at the weight progress. Then open the Food tab and log one meal. Checks that every label and number stays readable at 200% text.",
     "locale": "en-US",
     "geo": [41.8781, -87.6298],
     "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
@@ -84,7 +84,7 @@
     "id": "mehmet",
     "platform": "android",
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
-    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
+    "goal": "Sign up, log lunch by searching for foods (at least three items), create one custom food of your own, save the lunch as a meal template and add it to tomorrow's meal list, then compare today's protein with the target.",
     "locale": "tr-TR",
     "geo": [41.0082, 28.9784],
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
@@ -219,7 +219,7 @@
     "id": "katrin",
     "platform": "android",
     "profile": "Office worker, 34, from Cologne, trains three times a week, phone set to German with slightly larger text. Notices sloppy translations.",
-    "goal": "Registriert sich, loggt ihr Abendessen (Vollkornnudeln mit Tomatensoße), startet ein Training und loggt zwei Sätze mit Gewicht. Achtet auf abgeschnittene oder umbrochene deutsche Beschriftungen und auf Zahlen mit Dezimalkomma.",
+    "goal": "Registriert sich, legt ein Training an und gibt JEDER Übung mindestens einen Satz mit Gewicht und Wiederholungen, bevor sie startet (Training starten ohne Sätze ist ein bekannter Absturz: keine Aktionen dafür verschwenden). Startet das Training, loggt zwei Sätze, beendet es und loggt danach ihr Abendessen. Achtet auf abgeschnittene oder umbrochene deutsche Beschriftungen und auf Zahlen mit Dezimalkomma.",
     "locale": "de-DE",
     "geo": [50.9375, 6.9603],
     "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "dark"}
