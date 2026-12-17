@@ -13,4 +13,4 @@ jobs:
     steps:
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run agent-testers.yml --repo "$GITHUB_REPOSITORY" --ref main -f android_personas=malik,katrin,grace,mehmet -f ios_personas=jonas
+        run: gh workflow run agent-testers.yml --repo "$GITHUB_REPOSITORY" --ref main -f brief=AGENT_BRIEF_COVERAGE.md -f android_personas=olga,ravi,felipe,kenji -f ios_personas=none -f web_personas=amelie -f web_url=https://app.forgeform.de

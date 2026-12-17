@@ -30,7 +30,7 @@
     "id": "kenji",
     "platform": "android",
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
-    "goal": "Finish the main task in short sessions, leaving the app and coming back.",
+    "goal": "Sign up, log breakfast and a body weight, and build a plan with one exercise and one set. Then force-stop and relaunch the app and check that everything is still there; sign out, sign in again and check again; switch the phone's network off for one action (log a food) and on again and see whether the entry survives and syncs. Report any lost, duplicated or changed data.",
     "locale": "ja-JP",
     "geo": [35.6762, 139.6503],
     "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
@@ -57,7 +57,7 @@
     "id": "ravi",
     "platform": "android",
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
-    "goal": "Understand what the app is for and finish one task without English.",
+    "goal": "Sign up, then go through every item in Settings: switch the language to German and back, change the theme, notification settings, Sync now, data export, privacy and health-consent information (read only, never withdraw). After each change leave the screen and open it again to see whether it stuck. Open the Premium screen once and read the prices (never buy).",
     "locale": "hi-IN",
     "geo": [28.6139, 77.209],
     "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
@@ -66,7 +66,7 @@
     "id": "olga",
     "platform": "android",
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
-    "goal": "Go through every settings screen and check that each label fits.",
+    "goal": "Sign up, give every exercise of a new plan at least one set, finish one workout, and log body weight. Then open Progress: look at every chart and period filter, the history, personal records, and the body-measurements screen (try to add waist and hips; if a paywall appears, read it and leave without buying). Check numbers, axis labels and empty states.",
     "locale": "ru-RU",
     "geo": [55.7558, 37.6173],
     "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
@@ -75,7 +75,7 @@
     "id": "felipe",
     "platform": "android",
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
-    "goal": "Get to the main feature as fast as possible and use it twice in a row.",
+    "goal": "Sign up, then open the Premium screen from every place that mentions it (Food tab badge, rest timer, measurements) and read the feature list, prices and their periods (never buy or start a trial). Then log two foods, create a meal template from the Meal Templates screen and apply it. Check that colour is never the only signal (macro colours, status chips) with the colour filter on.",
     "locale": "pt-BR",
     "geo": [-23.5505, -46.6333],
     "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
@@ -192,7 +192,7 @@
     "id": "amelie",
     "platform": "web",
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
-    "goal": "Understand the main offer and compare the options before deciding.",
+    "goal": "Open the web app, register a trainer account (choose the account type for clients, tick the health consent), and explore the Trainer Console: the empty roster, the invite flow (create an invite link or code, never send it), programme library, meal library, check-in questions, the licence and plan screen (never buy or start a trial), then switch to the trainee app and back. Note every empty, loading or error state and anything cut off.",
     "locale": "fr-FR",
     "geo": [45.764, 4.8357],
     "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
