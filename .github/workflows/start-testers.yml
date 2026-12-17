@@ -13,4 +13,4 @@ jobs:
     steps:
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run agent-testers.yml --repo "$GITHUB_REPOSITORY" --ref main
+        run: gh workflow run agent-testers.yml --repo "$GITHUB_REPOSITORY" --ref main -f ios_personas=none
